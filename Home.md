@@ -2,4 +2,4 @@
 
 This wiki will support architecture documentation and other useful information.
 
-You'll find also ways to contribute to the project.
+You'll find also ways to contribute to the project: [[Contribution]]
